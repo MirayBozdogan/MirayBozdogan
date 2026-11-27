@@ -22,10 +22,8 @@ I build backend systems with a focus on clear domain logic, security and tests. 
 
 <br/>
 
-### My contributions, but make it arcade
+### My contribution farm
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/breakout-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/breakout-contribution-graph.svg">
-  <img alt="Breakout game breaking my contribution graph" src="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/breakout-contribution-graph.svg">
-</picture>
+<img alt="A pixel farmer watering a field where every crop is one of my contributions" src="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/farm.svg" width="100%">
+
+<sub>Every crop is a day I contributed — the busier the day, the bigger the harvest. Updated every hour.</sub>
