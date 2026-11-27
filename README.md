@@ -1,34 +1,37 @@
-Hi, I'm Miray 👋
-Backend-focused developer building practical web applications with Java / Spring Boot, Python / FastAPI and Next.js, and learning AWS through small, real projects.
+## Miray Bozdoğan
 
-🚀 Featured projects
-📦 Cargo Automation
-A full-stack shipment management system. Customers create and track shipments, staff handle acceptance and delivery, and admins manage staff and view reports.
+**Backend Developer** · Java & Spring Boot · Python & FastAPI · AWS
 
-Backend: Java 21, Spring Boot, Spring Security (JWT), Spring Data JPA, PostgreSQL, Flyway, Docker
-Frontend: Next.js, TypeScript, Vitest
-🔗 cargo-automation-backend · cargo-automation-frontend
-📅 Appointment Management (in progress)
-Appointment scheduling for small service businesses, with a waitlist that automatically fills cancelled slots. A freed slot is offered to the next matching customer for a limited time, is never given to two people, and pending offers survive restarts.
+I build backend systems with a focus on clear domain logic, security and tests. I enjoy turning real-world rules into reliable APIs, and I learn cloud by shipping small, real projects on AWS.
 
-🔗 appointment-management
-🎫 Smart Support
-A support ticket backend built with FastAPI and SQLite, with input validation and HTTP tests.
+<a href="https://www.linkedin.com/in/your-linkedin"><img src="https://skillicons.dev/icons?i=linkedin" height="26" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:your-email@example.com"><img src="https://skillicons.dev/icons?i=gmail" height="26" alt="Email"/></a>
 
-📄 PDF Assistant
-Extracts and searches content from PDFs and answers questions with source references, using AWS Bedrock.
+<br/>
 
-☁️ CloudPulse
-A hands-on AWS learning project using DynamoDB, Lambda Function URLs and CloudFront.
+### Tech
 
-🛠️ Tech stack
-Languages: Java · Python · TypeScript · JavaScript · SQL Backend: Spring Boot · Spring Security · JPA · FastAPI Frontend: Next.js · React Data: PostgreSQL · SQLite · DynamoDB · Flyway Cloud & tools: AWS (Lambda, DynamoDB, CloudFront, Bedrock) · Docker · Git · GitHub Actions
+<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,nextjs,postgres,aws,docker,githubactions&theme=dark" height="36" alt="Java, Spring, Python, FastAPI, TypeScript, Next.js, PostgreSQL, AWS, Docker, GitHub Actions"/>
 
-🌱 Currently
-Building the waitlist logic for Appointment Management
-Learning AWS by deploying small projects end to end
-📫 Contact
-LinkedIn: your-linkedin
-Email: your-email@example.com
+<br/>
 
+### Currently
 
+- Building backend services with Spring Boot
+- Deepening AWS through end-to-end deployments
+
+<br/>
+
+### My contributions, but make it arcade
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/pacman-contribution-graph.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/snake.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/snake.svg">
+</picture>
