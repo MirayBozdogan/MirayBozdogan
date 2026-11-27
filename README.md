@@ -25,13 +25,7 @@ I build backend systems with a focus on clear domain logic, security and tests. 
 ### My contributions, but make it arcade
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/pacman-contribution-graph.svg">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/snake.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/breakout-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/breakout-contribution-graph.svg">
+  <img alt="Breakout game breaking my contribution graph" src="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/breakout-contribution-graph.svg">
 </picture>
