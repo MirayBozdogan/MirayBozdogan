@@ -1,11 +1,9 @@
 ## Miray Bozdoğan
 
-**Backend Developer** · Java & Spring Boot · Python & FastAPI · AWS
+**Full Stack Developer** 
 
-I build backend systems with a focus on clear domain logic, security and tests. I enjoy turning real-world rules into reliable APIs, and I learn cloud by shipping small, real projects on AWS.
-
-<a href="https://www.linkedin.com/in/your-linkedin"><img src="https://skillicons.dev/icons?i=linkedin" height="26" alt="LinkedIn"/></a>&nbsp;
-<a href="mailto:your-email@example.com"><img src="https://skillicons.dev/icons?i=gmail" height="26" alt="Email"/></a>
+<a href="www.linkedin.com/in/miraybozdoğan"><img src="https://skillicons.dev/icons?i=linkedin" height="26" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:your-bozzdoganmiray4@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="26" alt="Email"/></a>
 
 <br/>
 
