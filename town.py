@@ -205,7 +205,7 @@ def build_svg(cells, total, since):
     H = TOWN_Y + 7 * PITCH + 34
     stats = life_stats(cells)
 
-    T, enter, step = 18.0, 1.2, 0.2
+    T, enter, step = 12.0, 0.8, 0.13
     walk = cols * step
     exit_t = enter + walk
     feet = TOWN_Y - 14
@@ -217,11 +217,11 @@ def build_svg(cells, total, since):
         f"@keyframes walk{{0%{{transform:translate(-30px,{top}px)}}"
         f"{pct(enter)}%{{transform:translate({x0}px,{top}px)}}"
         f"{pct(exit_t)}%{{transform:translate({x1}px,{top}px)}}"
-        f"{pct(exit_t + 1.2)}%,100%{{transform:translate({W + 30}px,{top}px)}}}}",
+        f"{pct(exit_t + 0.8)}%,100%{{transform:translate({W + 30}px,{top}px)}}}}",
         f".builder{{animation:walk {T}s linear infinite}}",
         "@keyframes fa{0%,49%{opacity:1}50%,100%{opacity:0}}",
         "@keyframes fb{0%,49%{opacity:0}50%,100%{opacity:1}}",
-        ".la{animation:fa .4s infinite}.lb{animation:fb .4s infinite}",
+        ".la{animation:fa .28s infinite}.lb{animation:fb .28s infinite}",
         "@keyframes swing{from{transform:rotate(0deg)}to{transform:rotate(45deg)}}",
         ".hammer{transform-box:fill-box;transform-origin:50% 100%;animation:swing .3s ease-in-out infinite alternate}",
         ".k{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0)}",
