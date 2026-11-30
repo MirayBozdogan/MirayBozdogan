@@ -169,12 +169,21 @@ def tree():
     return r(5, 8, 2, 4, "#7a4a2a") + r(2, 2, 8, 6, "#3f8a2b") + r(3, 1, 6, 1, "#4f9e38") + r(3, 3, 2, 2, "#5cb043")
 
 
-BUILDER = ["..hhhh..", ".hhhhhh.", ".hhssss.", ".hssess.", ".ssssss.", "..ssss..",
-           ".pppppp.", "ppppwppp", "spppppps"]
-LEGS_A = [".jj..jj.", ".jj..jj.", ".kk..kk."]
-LEGS_B = ["..jjjj..", "..jjjj..", "..kkkk.."]
+BUILDER = [  # long hair, pink bow
+    "..hhhh..",
+    ".hhhhbbh",
+    "hhsssbhh",
+    "hsessesh",
+    "hcssssch",
+    "hhsmmshh",
+    "hhpppphh",
+    "hppwwpph",
+    "spppppps",
+]
+LEGS_A = [".jjjjjj.", ".ss..ss.", ".kk..kk."]  # skirt, legs, shoes
+LEGS_B = [".jjjjjj.", "..ssss..", "..kkkk.."]
 PAL = {"h": "#4a2c1a", "s": "#f2c29b", "e": "#2b1d14", "p": "#8e6bd6", "w": "#ffffff",
-       "j": "#2f4b7c", "k": "#222222"}
+       "j": "#d1495b", "k": "#222222", "b": "#ff6fa5", "c": "#f59ca9", "m": "#c2415a"}
 
 ICONS = [  # thought-bubble icons, drawn in a 12x10 box
     r(2, 4, 6, 5, "#8c5a3c") + r(8, 5, 2, 3, "#8c5a3c") + r(3, 1, 1, 2, "#b0b7c3") + r(6, 0, 1, 2, "#b0b7c3"),
@@ -213,7 +222,7 @@ def build_svg(cells, total, since):
         "@keyframes fa{0%,49%{opacity:1}50%,100%{opacity:0}}",
         "@keyframes fb{0%,49%{opacity:0}50%,100%{opacity:1}}",
         ".la{animation:fa .4s infinite}.lb{animation:fb .4s infinite}",
-        "@keyframes swing{from{transform:rotate(-35deg)}to{transform:rotate(20deg)}}",
+        "@keyframes swing{from{transform:rotate(0deg)}to{transform:rotate(45deg)}}",
         ".hammer{transform-box:fill-box;transform-origin:50% 100%;animation:swing .3s ease-in-out infinite alternate}",
         ".k{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0)}",
         "@keyframes smoke{0%{transform:translateY(0);opacity:.9}100%{transform:translateY(-7px);opacity:0}}",
@@ -299,7 +308,7 @@ def build_svg(cells, total, since):
     body = pixels(BUILDER, PAL)
     legs = (f'<g transform="translate(0,18)"><g class="la">{pixels(LEGS_A, PAL)}</g>'
             f'<g class="lb">{pixels(LEGS_B, PAL)}</g></g>')
-    hammer = f'<g class="hammer">{r(15, 9, 2, 8, "#8c5a3c")}{r(13, 7, 6, 3, "#9aa5b1")}</g>'
+    hammer = f'<g class="hammer">{r(16, 10, 2, 8, "#8c5a3c")}{r(15, 8, 5, 3, "#9aa5b1")}</g>'
     bubble = (r(-4, -22, 20, 14, "#ffffff") + r(-5, -21, 22, 12, "#ffffff")
               + r(2, -7, 3, 3, "#ffffff") + r(0, -3, 2, 2, "#ffffff"))
     icons = "".join(f'<g class="ic{i}" transform="translate(0,-20)">{icon}</g>'
