@@ -14,7 +14,6 @@
 <img src="https://skillicons.dev/icons?i=postgres,dynamodb,aws,docker,maven,git,githubactions,vitest&theme=dark" height="36" alt="PostgreSQL, DynamoDB, AWS, Docker, Maven, Git, GitHub Actions, Vitest"/>
 
 <br/>
-
 ### Currently
 
 - Building backend services with Spring Boot
