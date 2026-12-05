@@ -1,15 +1,13 @@
-<h1 align="center">Miray Bozdoğan</h1>
+<h2 align="center">Hey, I'm Miray 👋</h2>
 
-<p align="center"><b>Full Stack Developer</b></p>
+<p align="center">
+  A full stack developer who enjoys turning ideas into things people can actually use.<br/>
+  Curious, detail-minded and always learning something new.
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/miraybozdoğan"><img src="https://skillicons.dev/icons?i=linkedin" height="32" alt="LinkedIn"/></a>&nbsp;
   <a href="mailto:bozdoganmiray4@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="32" alt="Email"/></a>
-</p>
-
-<p align="center">
-  I enjoy turning ideas into things people can actually use.<br/>
-  Curious, detail-minded and always learning something new.
 </p>
 
 <br/>
@@ -45,8 +43,6 @@
 </p>
 
 <br/>
-
-<h3 align="center">🏘️ My contribution neighborhood</h3>
 
 <img alt="A pixel builder walking through a neighborhood where every house is a day I contributed" src="https://raw.githubusercontent.com/MirayBozdogan/MirayBozdogan/output/town.svg" width="100%">
 
