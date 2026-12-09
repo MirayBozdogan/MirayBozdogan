@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/miraybozdoğan"><img src="https://skillicons.dev/icons?i=linkedin" height="32" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:bozdoganmiray4@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="32" alt="Email"/></a>
+  <a href="mailto:bozdoganmiray4@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="32" alt="Email"/></a>&nbsp;
+  <a href="https://medium.com/@bozdoganmiray4"><img src="assets/medium.svg" height="32" alt="Medium"/></a>
 </p>
 
 <br/>
