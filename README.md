@@ -10,7 +10,6 @@
   <a href="mailto:bozdoganmiray4@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="32" alt="Email"/></a>&nbsp;
   <a href="https://medium.com/@bozdoganmiray4"><img src="assets/medium.svg" height="32" alt="Medium"/></a>
 </p>
-
 <br/>
 <h3 align="center">🧰 Toolbox</h3>
 
